@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة التحكم | الإعدادات</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <script defer src="../js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="../images/logo.svg" alt="شعار العيادة" class="logo">
+      <div class="brand-text">
+        <strong>عيادة الابتسامة</strong>
+        <span>لوحة التحكم</span>
+      </div>
+    </div>
+    <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="topNav">
+      <a href="../index.html" class="nav-link">الموقع</a>
+      <a href="overview.html" class="nav-link">نظرة عامة</a>
+      <a href="add-patient.html" class="nav-link">إضافة مراجع</a>
+      <a href="settings.html" class="nav-link">الإعدادات</a>
+    </nav>
+  </header>
+
+  <aside class="side-nav" id="sideNav">
+    <div class="side-title">لوحة التحكم</div>
+    <a href="overview.html">نظرة عامة</a>
+    <a href="add-patient.html">إضافة مراجع</a>
+    <a href="settings.html">الإعدادات</a>
+    <hr/>
+    <a href="../index.html">العودة للموقع</a>
+  </aside>
+
+  <main class="container">
+
+<section class="page-header">
+  <h2>الإعدادات</h2>
+  <p class="muted">إعدادات شكلية للواجهة (تجريبية).</p>
+</section>
+
+<form class="form narrow" id="settingsForm">
+  <div class="form-row">
+    <label>لون أساسي</label>
+    <input type="color" name="primary" value="#0077b6">
+  </div>
+  <div class="form-row">
+    <label>تفعيل القائمة الجانبية</label>
+    <input type="checkbox" name="sidebar" checked>
+  </div>
+  <div class="form-actions">
+    <button type="submit" class="btn primary">تطبيق</button>
+  </div>
+</form>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2025 عيادة الابتسامة. جميع الحقوق محفوظة.</div>
+    <div class="mini-links">
+      <a href="../privacy.html" class="muted">الخصوصية</a>
+      <a href="../terms.html" class="muted">الشروط</a>
+    </div>
+  </footer>
+</body>
+</html>

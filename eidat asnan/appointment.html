@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عيادة الابتسامة | حجز موعد</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="images/logo.svg" alt="شعار العيادة" class="logo">
+      <div class="brand-text">
+        <strong>عيادة الابتسامة</strong>
+        <span>طب الأسنان التجميلي والعلاجي</span>
+      </div>
+    </div>
+    <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="topNav">
+      <a href="index.html" class="nav-link">الرئيسية</a>
+      <a href="services.html" class="nav-link">الخدمات</a>
+      <a href="doctors.html" class="nav-link">الأطباء</a>
+      <a href="appointment.html" class="nav-link">حجز موعد</a>
+      <a href="contact.html" class="nav-link">تواصل معنا</a>
+      <a href="dashboard/overview.html" class="nav-link dash">لوحة التحكم</a>
+    </nav>
+  </header>
+
+  <aside class="side-nav" id="sideNav">
+    <div class="side-title">التنقل</div>
+    <a href="index.html">الرئيسية</a>
+    <a href="services.html">الخدمات</a>
+    <a href="doctors.html">الأطباء</a>
+    <a href="appointment.html">حجز موعد</a>
+    <a href="contact.html">تواصل معنا</a>
+    <hr/>
+    <a href="dashboard/overview.html">لوحة التحكم</a>
+  </aside>
+
+  <main class="container">
+
+<section class="page-header">
+  <h2>حجز موعد</h2>
+  <p>املأ النموذج وسيتم التواصل معك لتأكيد الموعد.</p>
+</section>
+
+<form class="form" id="appointmentForm">
+  <div class="form-row">
+    <label>الاسم الكامل</label>
+    <input type="text" name="fullName" required placeholder="مثال: أحمد محمد">
+  </div>
+  <div class="form-row">
+    <label>الهاتف</label>
+    <input type="tel" name="phone" required placeholder="05xxxxxxxx">
+  </div>
+  <div class="form-row">
+    <label>الخدمة المطلوبة</label>
+    <select name="service" required>
+      <option value="">اختر خدمة</option>
+      <option>تنظيف وتلميع</option>
+      <option>تقويم الأسنان</option>
+      <option>زراعة الأسنان</option>
+      <option>حشوات تجميلية</option>
+      <option>فينير</option>
+      <option>تبييض الأسنان</option>
+    </select>
+  </div>
+  <div class="form-row">
+    <label>التاريخ</label>
+    <input type="date" name="date" required>
+  </div>
+  <div class="form-row">
+    <label>الوقت</label>
+    <input type="time" name="time" required>
+  </div>
+  <div class="form-row">
+    <label>ملاحظات</label>
+    <textarea name="notes" rows="4" placeholder="أي تفاصيل إضافية..."></textarea>
+  </div>
+  <div class="form-actions">
+    <button type="submit" class="btn primary">إرسال الطلب</button>
+    <button type="reset" class="btn">مسح</button>
+  </div>
+  <p class="form-note muted">※ لن نقوم بمشاركة بياناتك مع أي طرف ثالث.</p>
+</form>
+
+<div class="dialog" id="successDialog" hidden>
+  <div class="dialog-box">
+    <h3>تم استلام طلبك ✅</h3>
+    <p>سنقوم بالتواصل معك لتأكيد الموعد قريبًا.</p>
+    <button class="btn primary" data-close>إغلاق</button>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2025 عيادة الابتسامة. جميع الحقوق محفوظة.</div>
+    <div class="mini-links">
+      <a href="privacy.html" class="muted">الخصوصية</a>
+      <a href="terms.html" class="muted">الشروط</a>
+    </div>
+  </footer>
+</body>
+</html>
